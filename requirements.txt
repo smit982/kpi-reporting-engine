@@ -1,0 +1,4 @@
+psycopg2-binary==2.9.9
+schedule==1.2.2
+pytest==8.1.1
+pytest-mock==3.12.0
